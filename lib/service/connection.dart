@@ -1,17 +1,17 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:auction/model/api.dart';
-import 'package:auction/model/towing.dart';
-import 'package:auction/service/initialization.dart';
 import 'package:http/http.dart' as http;
 
+import '../model/api.dart';
 import '../model/auction.dart';
 import '../model/auction_type.dart';
 import '../model/bid.dart';
 import '../model/method.dart';
+import '../model/towing.dart';
 import '../model/towing_param.dart';
 import '../model/user.dart';
+import 'initialization.dart';
 
 class ApiService {
   Future<http.Response> call({

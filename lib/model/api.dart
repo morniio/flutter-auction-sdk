@@ -1,4 +1,5 @@
-import 'package:auction/model/user.dart';
+
+import 'package:morni_auction/model/user.dart';
 
 class ApiResponse<T> {
   final bool success;

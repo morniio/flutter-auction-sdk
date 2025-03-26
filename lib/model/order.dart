@@ -1,4 +1,5 @@
-import 'package:auction/model/vehicle.dart';
+
+import 'package:morni_auction/model/vehicle.dart';
 
 import 'featuredImage.dart';
 
