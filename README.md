@@ -3,22 +3,6 @@
 ## Overview
 This library provides a convenient way to interact with a backend API for an auction-based system. It handles authentication, API requests, and response parsing.
 
-## Prerequisites
-Before using this library, ensure you have:
-- Dart SDK installed
-- `http` package included in your `pubspec.yaml`
-
-## Installation
-Add the necessary dependencies to your `pubspec.yaml`:
-```yaml
-dependencies:
-  http: ^0.13.3
-```
-Then, run:
-```sh
-dart pub get
-```
-
 ## Initialization
 Before making API calls, initialize `MorniService` with your backend URL and authentication token:
 ```dart
