@@ -1,3 +1,7 @@
-## 0.0.1
+## 0.1.0
 
-* TODO: Describe initial release.
+* Initial release of the API Service library.
+* Includes basic API functionality for making GET, POST, PUT, and DELETE requests.
+* Supports file uploads using multipart/form-data.
+* Provides methods for interacting with auctions, bidding, user information, payments, and towing requests.
+* Includes error handling for API responses and user-friendly messages.
