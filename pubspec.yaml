@@ -1,7 +1,8 @@
 name: auction
 description: "auction sdk"
 version: 0.1.0
-homepage:
+homepage: https://bitbucket.org/morni-auction/auction-flutter-sdk
+
 
 environment:
   sdk: ^3.7.2
