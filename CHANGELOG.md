@@ -7,4 +7,4 @@
 * Includes error handling for API responses and user-friendly messages.
 
 ## 0.1.1 
-* fix package name
+* fix example
