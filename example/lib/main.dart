@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'home_screen.dart';
 
 void main() {
-  MorniService.init("http://127.0.0.1:8000", "10|YgGARjfiZmNRfN8Y4lYiqNpkKjkTL2Pgra9K7Bfq58d87280", Language.en);
+  MorniService.init("", "", Language.en);
   runApp(AuctionApp());
 }
 
