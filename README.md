@@ -1,8 +1,5 @@
 # API Service Library for Dart
 
-## Overview
-This library provides a convenient way to interact with a backend API for an auction-based system. It handles authentication, API requests, and response parsing.
-
 ## Initialization
 Before making API calls, initialize `MorniService` with your backend URL and authentication token:
 ```dart
