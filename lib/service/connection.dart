@@ -109,7 +109,7 @@ class ApiService {
       if (response.statusCode == 200) {
         return ApiResponse.fromJson(
           bodyJson,
-              (data) => User.fromJson(data),
+              (data) => User.fromJson(data['user']),
         );
       } else {
         return ApiResponse(
@@ -235,7 +235,7 @@ class ApiService {
     };
 
     try {
-      final response = await call(endpoint: 'payment', method: Method.POST, files: files,body: body);
+      final response = await call(endpoint: 'auction/pay', method: Method.POST, files: files,body: body);
       final bodyJson = jsonDecode(response.body);
 
       if (response.statusCode == 201) {
@@ -258,7 +258,7 @@ class ApiService {
 
   Future<ApiResponse<Towing>> requestTowing(TowingParam param) async {
     try {
-      final response = await call(endpoint: 'towing-request', method: Method.POST, body: param.toJson());
+      final response = await call(endpoint: 'auction/towing-request', method: Method.POST, body: param.toJson());
       final bodyJson = jsonDecode(response.body);
 
       if (response.statusCode == 201) {

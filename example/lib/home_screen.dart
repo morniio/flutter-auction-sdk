@@ -116,7 +116,7 @@ class HomeScreenState extends State<HomeScreen> {
                           onPressed: () async {
                             final userResponse =
                                 await apiService.getUser();
-                            print(userResponse.data?.morniUserId);
+                            print('qqqqqqq ${userResponse.data?.id}');
                           },
                           child: Text("get user"),
                         ),
